@@ -8,3 +8,5 @@ o
 yarn install
 ```
 3. Cambiar variables de entorno
+
+4. Ejecutar ```npm start```
